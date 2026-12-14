@@ -1,0 +1,2 @@
+/* Tailwind 4 does not run on Sass files, so it has its own CSS entry; styles.scss holds the tokens and globals. */
+@import 'tailwindcss';

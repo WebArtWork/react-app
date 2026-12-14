@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-startup-language="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<!-- Cascade layers in this order before any stylesheet: Tailwind preflight (base) must not override the
+			react-prime theme (layer primereact), and Tailwind utilities still win over both. -->
+		<style>
+			@layer theme, base, primereact, components, utilities;
+		</style>
+		<!-- themeModeScript() of @wawjs/react-core: the saved light or dark mode before first paint. -->
+		<script>
+			try{var m=localStorage.getItem('theme.mode');document.documentElement.setAttribute('data-mode',m==='dark'||m==='light'?m:'light')}catch(e){document.documentElement.setAttribute('data-mode','light')}
+		</script>
+		<!-- startupScript() of @wawjs/react-core: cover the page when the saved language differs from English. -->
+		<script>
+			(function(){var r=document.documentElement,s=r.getAttribute('data-startup')==='always';if(!s){try{var l=localStorage.getItem('waStoretranslate.language'),b=r.getAttribute('data-startup-language');s=!!l&&!!b&&l!==b}catch(e){}}if(s){r.classList.add('wstartup-pending');setTimeout(function(){r.classList.remove('wstartup-pending')},15000)}})();
+		</script>
+		<meta name="author" content="Web Art Work" />
+		<meta name="theme-color" content="#f3f4f7" />
+		<meta property="og:site_name" content="React packages" />
+		<link rel="icon" type="image/png" href="/favicon.png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<!--app-head-->
+	</head>
+	<body>
+		<div id="wstartup" class="wstartup" role="status" aria-live="polite">
+			<div class="wstartup__content">
+				<div class="wstartup__halo">
+					<img class="wstartup__logo" src="/logo.png" alt="" width="128" height="128" />
+				</div>
+				<span class="wstartup__label">Loading</span>
+			</div>
+		</div>
+		<div id="root"><!--app-html--></div>
+		<script type="module" src="/src/main.tsx"></script>
+	</body>
+</html>

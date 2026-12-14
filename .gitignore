@@ -1,0 +1,17 @@
+# Build output and caches
+/dist
+/coverage
+*.tsbuildinfo
+
+# Dependencies
+/node_modules
+npm-debug.log
+
+# Editors and local tool settings
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# System files
+.DS_Store
+Thumbs.db
