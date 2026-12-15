@@ -66,9 +66,7 @@ export function PrimePage() {
 				links={{ readme: 'README', npm: 'npm' }}
 			/>
 			<p className="m-0 max-w-3xl text-sm">
-				{t(
-					'This page uses the Lara light theme in both modes. Until 19.0.0 is published it runs the latest published version.',
-				)}
+				{t('This page uses the Lara light theme in both modes.')}
 			</p>
 			<Toast ref={toast} position="bottom-center" />
 
