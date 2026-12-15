@@ -35,7 +35,7 @@
 	},
 	"dependencies": {
 		"@wawjs/react-core": "19.0.0",
-		"@wawjs/react-prime": "1.0.2",
+		"@wawjs/react-prime": "19.0.0",
 		"@wawjs/react-translate": "19.0.0",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
