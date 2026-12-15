@@ -35,6 +35,6 @@ describe('translations', () => {
 	});
 
 	it('never uses the em dash', () => {
-		expect(JSON.stringify(ua)).not.toContain('—');
+		expect(JSON.stringify(ua)).not.toContain('\u2014');
 	});
 });

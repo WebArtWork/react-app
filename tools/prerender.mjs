@@ -18,8 +18,7 @@ if (!template.includes('<!--app-head-->') || !template.includes('<!--app-html-->
 }
 
 // React 19 renders the <title>, <meta> and <link> tags of a page first in its output; they belong in <head>.
-const hoistable =
-	/^(?:<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*>|<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>)/;
+const hoistable = /^(?:<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*>)/;
 
 function splitHead(html) {
 	let head = '';
